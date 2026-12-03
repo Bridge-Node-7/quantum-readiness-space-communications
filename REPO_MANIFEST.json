@@ -50,8 +50,8 @@
     },
     {
       "path": ".github/workflows/docs-link-check.yml",
-      "bytes": 1079,
-      "sha256": "ded4af5efaed6c5f8d979e472c43305d280e5842aa8876f5debee2bb6db002c8"
+      "bytes": 1144,
+      "sha256": "1b3e5370703b892db9c7a1d33bc30a0bf576af92b76747f52c63f4fe24710eba"
     },
     {
       "path": ".github/workflows/methodology-integrity.yml",
