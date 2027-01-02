@@ -46,7 +46,7 @@
     {
       "path": ".github/workflows/codeql.yml",
       "bytes": 831,
-      "sha256": "3b3a33d3174fcb0258ed234d9c5b575371470d0ed002e6afddce1eb8aac0bcfd"
+      "sha256": "2d780e3af402ae2f7863b4392c91190aef6faa61c3d29a8325618c5c33c4924b"
     },
     {
       "path": ".github/workflows/docs-link-check.yml",
